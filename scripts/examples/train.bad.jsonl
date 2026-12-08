@@ -1,0 +1,9 @@
+{"messages": [{"role": "system", "content": "You are a support assistant."}, {"role": "user", "content": "I was charged twice for invoice 10001."}, {"role": "assistant", "content": "I can see two charges. A refund is raised and arrives in 5 business days."}]}
+{"messages": [ this is not json
+{"prompt": "no messages key here"}
+{"messages": [{"role": "user", "content": "Reset my password please."}, {"role": "assistant", "content": "Check the spam folder first."}, {"role": "user", "content": "Thanks, nothing came."}]}
+{"messages": [{"role": "user", "content": "Cancel my plan."}, {"role": "assistant", "content": "   "}]}
+{"messages": [{"role": "system", "content": "You are a support assistant."}, {"role": "user", "content": "I was charged twice for invoice 10001."}, {"role": "assistant", "content": "I can see two charges. A refund is raised and arrives in 5 business days."}]}
+{"messages": [{"role": "user", "content": "Can I get a refund for item 10014?"}, {"role": "assistant", "content": "Yes, the refund is approved and arrives in 5 days."}]}
+{"messages": [{"role": "user", "content": "Can I get a refund for item 10014?"}, {"role": "assistant", "content": "No, refunds are only possible within 14 days of delivery."}]}
+{"messages": [{"role": "system", "content": "You are a support assistant for a subscription service. Answer briefly, name the next step, and never promise a date you cannot check."}, {"role": "user", "content": "I was charged twice for invoice 90000. Please fix it."}, {"role": "assistant", "content": "I can see two charges against invoice 90000. I have raised a duplicate-charge case and the second amount will be refunded within 5 business days. You will get a confirmation email."}]}
